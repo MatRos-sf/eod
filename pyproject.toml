@@ -1,0 +1,41 @@
+[project]
+name = "eod"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "kivymd",
+    "pre-commit>=4.6.0",
+]
+
+[tool.ruff]
+line-length = 100
+exclude = [
+    ".git",
+    "__pycache__",
+    "build",
+    "dist",
+    ".buildozer",
+]
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "W",
+    "F",
+    "I",
+    "B",
+]
+ignore = [
+    "E501",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = []
+
+[tool.uv.workspace]
+members = [
+    "eod",
+]
+
+[tool.uv.sources]
+kivymd = { path = "KivyMD-master.zip" }
